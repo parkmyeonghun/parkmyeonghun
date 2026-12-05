@@ -14,7 +14,7 @@
 | **[타이어 시험생산 불량 예측](https://github.com/parkmyeonghun/tire-defect-prediction)**<br><sub>한국타이어 경진대회 · 4인 팀 PM</sub> | 도메인 기반 피처 재설계, 비용 구조를 반영한 선택 전략, 통계 검정 기반 실험 관리 | Recall **25% → 78%**<br>AUC **0.724 → 0.835** |
 | **[프레스 유압펌프 이상 조기경보](https://github.com/parkmyeonghun/press-pump-anomaly-detection)**<br><sub>KAMP 제6회 제조데이터 분석경진대회</sub> | 정상 데이터만 학습하는 1D-CNN AE + 통계 검출기 하이브리드, 시간 블록 교차검증 설계 | 실제 이상 **17/17** 탐지<br>오경보율 **1.42%** |
 | **[맞춤형 주택청약 추천 DB](https://github.com/parkmyeonghun/housing-subscription-db)**<br><sub>데이터베이스시스템 · 4인 팀</sub> | 배점표 데이터화, 언피벗·구간 조인 가점 계산, 윈도우 함수 기반 추천 쿼리 | 테이블 8개 · 뷰 4개<br>분석 쿼리 6종 |
-| **[촌수의사 · 한우농가 AI 서비스](https://github.com/mnms-chonsu-lab)**<br><sub>AI·디지털 사회문제 해결 챌린지 (과기정통부·NIA)</sub> | 하이브리드 멀티에이전트 아키텍처, YOLO11s 행동 인식, SigLIP 2 제로샷 | **협회장상**<br>부위 확인 정확도 93.8% |
+| **[촌수의사 · 한우농가 AI 서비스](https://github.com/parkmyeonghun/chonsu-farm-ai-modules)**<br><sub>과기정통부·NIA 챌린지 · 4인 팀 AI 담당</sub> | AI 에이전트 3개, 법령 기반 규칙 코드 5종(테스트 103개), YOLO11s 행동 인식·SigLIP 2 부위 확인 | **협회장상**<br>부위 확인 정확도 93.8% |
 | **[SACV-Net 보이스피싱 탐지](https://github.com/parkmyeonghun/sacvnet-voice-phishing-detection)**<br><sub>TOBIG's 컨퍼런스</sub> | 텍스트·음성 Gated Cross-Attention 융합, 라벨 재정의로 데이터 지름길 제거 | 정확도 **99.8%**<br>F1 0.996 |
 | **[봉제 작업 영상 분류](https://github.com/parkmyeonghun/sewing-action-classification)**<br><sub>졸업논문 · 4인 공동저자</sub> | SSIM 중복 프레임 제거 + DWPose 관절 시계열 + BiLSTM | 정확도 **99.4%**<br>처리 속도 약 5배 |
 | **[사진 속 위치 노출 위험 분석](https://github.com/parkmyeonghun/landmark-location-exposure)**<br><sub>기계학습 팀 프로젝트</sub> | ResNet-50 학습 방식 3종 × 시드 3 비교, 사전 고정 규칙으로 모델 선택 | 인식 정확도 **96.8%**<br>Macro-F1 0.969 |
