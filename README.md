@@ -17,7 +17,7 @@
 | **[촌수의사 · 한우농가 AI 서비스](https://github.com/parkmyeonghun/chonsu-farm-ai-modules)**<br><sub>과기정통부·NIA 챌린지 · 4인 팀 AI 담당</sub> | AI 에이전트 3개, 법령 기반 규칙 코드 5종(테스트 103개), YOLO11s 행동 인식·SigLIP 2 부위 확인 | **협회장상**<br>부위 확인 정확도 93.8% |
 | **[SACV-Net 보이스피싱 탐지](https://github.com/parkmyeonghun/sacvnet-voice-phishing-detection)**<br><sub>TOBIG's 컨퍼런스</sub> | 텍스트·음성 Gated Cross-Attention 융합, 라벨 재정의로 데이터 지름길 제거 | 정확도 **99.8%**<br>F1 0.996 |
 | **[봉제 작업 영상 분류](https://github.com/parkmyeonghun/sewing-action-classification)**<br><sub>졸업논문 · 4인 공동저자</sub> | SSIM 중복 프레임 제거 + DWPose 관절 시계열 + BiLSTM | 정확도 **99.4%**<br>처리 속도 약 5배 |
-| **[사진 속 위치 노출 위험 분석](https://github.com/parkmyeonghun/landmark-location-exposure)**<br><sub>기계학습 팀 프로젝트</sub> | ResNet-50 학습 방식 3종 × 시드 3 비교, 사전 고정 규칙으로 모델 선택 | 인식 정확도 **96.8%**<br>Macro-F1 0.969 |
+| **[사진 속 위치 노출 위험 분석](https://github.com/parkmyeonghun/landmark-location-exposure)**<br><sub>기계학습 팀 프로젝트</sub> | 모델 3개(ResNet-50, DeiT-S, Swin-T)와 사진 1,952장으로 가림 실험, JPEG 저장 뒤 효과까지 확인 | **48개 조건 모두** 대조군보다<br>위치 보호 효과가 높음 |
 
 <br>
 
